@@ -1,0 +1,28 @@
+/* Additional styles if needed */
+
+/* Audio recorder animations */
+@keyframes pulse-delay-1 {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes pulse-delay-2 {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animation-delay-100 {
+  animation-delay: 0.1s !important;
+}
+
+.animation-delay-200 {
+  animation-delay: 0.2s !important;
+}
